@@ -502,6 +502,8 @@ A curated list of machine learning papers, codes, libraries, and databases appli
 
 7. sCO2: Spatial data along the tube for heated and cooled pipe under supercritical pressure. It includes around 50 cases, which is a good start for regression-based models to replace correlations. ([Data](https://www.ike.uni-stuttgart.de/forschung/Ueberkritisches-CO2/dns/ "Data") | [Paper-1](https://www.sciencedirect.com/science/article/abs/pii/S0017931017353176 "Paper-1") | [Paper-2](https://www.sciencedirect.com/science/article/abs/pii/S0017931017307998 "Paper-2"))
 
+8. CFD Flow Benchmark: OpenFOAM channel flow and passive thermal transport, v0.2.0, 2026. Data from 102 computed runs, with analytical profiles, conservation and mesh-refinement checks for CFD surrogate modeling and verification. CC BY 4.0. ([Version DOI](https://doi.org/10.5281/zenodo.25664923) | [Dataset](https://www.kaggle.com/datasets/no1tony/cfd-flow-benchmark-openfoam-slit-transport))
+
 
 ## Online Resources
 
